@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Feedback Form</title>
+<style>
+body{
+font-family: Arial;
+background:#f2f2f2;
+}
+
+.container{
+width:400px;
+margin:100px auto;
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 0 10px gray;
+}
+
+input, textarea, select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+background:#007bff;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>Feedback Form</h2>
+
+<form action="submit.php" method="POST">
+
+<input type="text" name="name" placeholder="Enter your name" required>
+
+<input type="email" name="email" placeholder="Enter your email" required>
+
+<select name="rating" required>
+<option value="">Rate Us</option>
+<option value="5">Excellent</option>
+<option value="4">Good</option>
+<option value="3">Average</option>
+<option value="2">Poor</option>
+<option value="1">Very Poor</option>
+</select>
+
+<textarea name="message" placeholder="Write your feedback"></textarea>
+
+<button type="submit">Submit Feedback</button>
+
+</form>
+</div>
+
+</body>
+</html>
